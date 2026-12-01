@@ -1,0 +1,17 @@
+{
+  "name": "paper-submission-review",
+  "displayName": "Paper Submission Review",
+  "version": "1.0.0",
+  "description": "Comprehensive pre-submission academic paper review skill covering terminology/notation consistency, citation verification, data/plot checks, submission portal alignment, formatting/double-blind anonymity, and LLM defensive-wording & metadata scrubbing.",
+  "author": {
+    "name": "breakvex",
+    "url": "https://github.com/breakvex"
+  },
+  "homepage": "https://github.com/breakvex/paper-submission-review",
+  "repository": "https://github.com/breakvex/paper-submission-review",
+  "suggestedPrompts": [
+    "用 paper-submission-review 全面审查当前目录的论文",
+    "对这篇投稿 PDF 做双盲匿名检查和 AI/Codex 元数据残留扫描",
+    "核查论文公式符号、参考文献格式与表格数据精度一致性"
+  ]
+}

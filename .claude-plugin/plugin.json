@@ -1,0 +1,12 @@
+{
+  "name": "paper-submission-review",
+  "version": "1.0.0",
+  "description": "Comprehensive pre-submission academic paper review skill covering terminology/notation, citations, data/plot consistency, submission portal alignment, formatting/double-blind anonymity, and LLM hygiene.",
+  "author": {
+    "name": "breakvex",
+    "url": "https://github.com/breakvex"
+  },
+  "homepage": "https://github.com/breakvex/paper-submission-review",
+  "repository": "https://github.com/breakvex/paper-submission-review",
+  "license": "MIT"
+}
